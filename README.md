@@ -1,4 +1,4 @@
-# Hi there, I'm Sani Kumar Vishwakarma 👋
+# Hi there, I'm SaniKumar Vishwakarma 👋
 
 ### Aspiring AI Engineer | Generative AI | LLMs | Agentic AI
 
